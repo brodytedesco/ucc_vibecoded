@@ -6,6 +6,7 @@ A small workspace for building and testing Splunk UCC (Unified Configuration Con
 - Create a venv: `python -m venv .venv && source .venv/bin/activate`
 - Install core tools: `pip install splunk-add-on-ucc-framework llama-index llama-index-embeddings-huggingface torch`
 - Ask the docs: `python rag/pipeline.py query "How do I configure a UCC input?" --top-k 5`
+- Or start your favourite CLI LLM and get them to do this for you ;)
 
 ## How the docs helper works
 - The raw UCC corpus lives in `docs/full_ucc.txt`.
