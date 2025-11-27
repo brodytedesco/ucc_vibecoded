@@ -1,6 +1,6 @@
 # UCC Vibe Toolkit
 
-A small workspace for building and testing Splunk UCC (Unified Configuration Console) add-ons with local documentation lookup. It ships with an example add-on for reference plus a retrieval helper to answer UCC questions from the bundled docs.
+A small workspace for building and testing Splunk UCC (Unified Configuration Console) add-ons with local documentation lookup. It ships with the documents already indexed and chunked
 
 ## Quick start
 - Create a venv: `python -m venv .venv && source .venv/bin/activate`
